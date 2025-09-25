@@ -1,0 +1,5 @@
+.ig_cookies.pkl
+instagram_posts.json
+
+/__pycache__
+/node_modules
